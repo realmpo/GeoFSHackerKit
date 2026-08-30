@@ -70,7 +70,7 @@
                         }
                         return m;
                     };
-                }@
+                }
             } else {
                 alert("Hacker Kit: Could not automatically locate the engine structure on this aircraft.");
             }
